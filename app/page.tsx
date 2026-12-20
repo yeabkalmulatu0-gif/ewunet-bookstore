@@ -20,11 +20,11 @@ const BOOKS: Book[] = [
     author: "ያብቃል ሙላቱ (WASH Engineer)",
     description:
       "የውሃ ወጪን እስከ 70% የሚቀንስ ተግባራዊ የአሠራር መመሪያ! በአካባቢያችን በሚገኙ 3 በርሜሎች፣ ጠጠር፣ አሸዋና ከሰል የታጠበውን ውሃ አጣርቶ መልሶ መጠቀም የሚያስችል ሙሉ ሥዕላዊ መመሪያ።",
-    originalPrice: 650,
-    salePrice: 350,
+    originalPrice: 850,
+    salePrice: 500,
     buyersCount: 148,
-    coverUrl: "YOUR_SUPABASE_COVER_IMAGE_URL",
-    downloadUrl: "YOUR_SUPABASE_CAR_WASH_PDF_URL",
+    coverUrl: "https://wtecercawjskgndazsmp.supabase.co/storage/v1/object/public/Books/Cover%20page.jpg",
+    downloadUrl: "https://wtecercawjskgndazsmp.supabase.co/storage/v1/object/public/Books/Car_wash_main_body.pdf",
   },
   {
     id: "digital-skills-free",
